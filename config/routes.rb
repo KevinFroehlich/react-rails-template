@@ -13,5 +13,6 @@ Rails.application.routes.draw do
 
    # Defines the root path route ("/")
    # root "posts#index"
-   get "/*path", to: "homepage#index"
+   get "*path", to: "homepage#index",
+     constraints: ->(req) { !req.path.start_with?("/rails/active_storage") }
 end
