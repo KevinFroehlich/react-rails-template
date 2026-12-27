@@ -3,3 +3,4 @@ import "@hotwired/turbo-rails"
 import "./controllers"
 import "./components"
 import "bootstrap/dist/css/bootstrap.min.css"
+import "../assets/stylesheets/application.css";
